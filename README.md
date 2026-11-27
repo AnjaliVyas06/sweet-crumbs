@@ -1,20 +1,91 @@
-# Sweet Crumbs
+# 🧁 Sweet Crumbs
 
-A boutique bakery and celebration platform built with React, Vite, Tailwind CSS, React Router, and Lucide.
+### A Little Sweetness for Every Celebration.
 
-## Getting started
+Sweet Crumbs is a modern, interactive bakery website built to bring the joy of cakes and celebrations together. It combines a charming boutique bakery experience with the ability to explore and customize cakes for special occasions.
 
-Install dependencies and start the local development server:
+## ✨ About the Project
 
-```sh
+Sweet Crumbs is designed with a warm, elegant and welcoming aesthetic. The goal is to create more than just a bakery website — it's a digital space where customers can discover sweet treats and explore personalized cake experiences.
+
+## 🎀 Features
+
+* **Beautiful Homepage** — A welcoming bakery landing page with featured sections.
+* **Cake Studio** — Explore the custom cake experience.
+* **Cake Collection** — Discover cakes and bakery products.
+* **Responsive Design** — Designed to work across desktop, tablet and mobile screens.
+* **Elegant UI** — A boutique-inspired design with warm colours and clean typography.
+* **Smooth Navigation** — Easy navigation between website pages.
+
+## 🛠️ Tech Stack
+
+* **Frontend:** React.js
+* **Build Tool:** Vite
+* **Language:** JavaScript (ES6+)
+* **Styling:** Tailwind CSS
+* **Routing:** React Router
+* **Icons:** Lucide React
+
+## 🎨 Design Philosophy
+
+Sweet Crumbs uses a soft, premium bakery-inspired visual identity.
+
+**Colour palette:**
+
+* Warm Ivory
+* Blush Pink
+* Muted Peach
+* Dusty Rose
+* Chocolate Brown
+
+The design focuses on simplicity, elegance, and a delightful user experience.
+
+## 🚀 Getting Started
+
+Follow these steps to run the project locally.
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/AnjaliVyas06/sweet-crumbs.git
+```
+
+### 2. Navigate to the project folder
+
+```bash
+cd sweet-crumbs
+```
+
+### 3. Install dependencies
+
+```bash
 npm install
+```
+
+### 4. Start the development server
+
+```bash
 npm run dev
 ```
 
-Use `npm run build` to create a production build and `npm run lint` to check the source.
+Open the local URL provided in your terminal to view the website.
 
-## Current milestone
+## 🔮 Future Enhancements
 
-The first milestone establishes the Sweet Crumbs brand and responsive Home page. Page sections and shared UI live in `src/pages` and `src/components`; featured cake and testimonial content is kept in `src/data/home.js`. Cake inquiry links open an email draft for now. Later milestones can add the Cake Studio, Celebration Planner, gift builder, and API-backed orders without mixing them into the landing page.
+* Advanced cake customization.
+* Celebration planning.
+* Personalized dessert hampers.
+* Customer accounts and wishlists.
+* Online ordering and order tracking.
+* Admin dashboard and inventory management.
+* Backend integration using Node.js, Express and MongoDB.
 
-React Router is configured from the start, and Tailwind CSS is connected through the Vite plugin. Most editorial styling lives in `src/App.css`, while the Tailwind entry point and global design tokens live in `src/index.css`.
+## 👩‍💻 Developer
+
+**Anjali Vyas**
+
+* GitHub: [@AnjaliVyas06](https://github.com/AnjaliVyas06)
+
+---
+
+*Made with creativity, code, and a little extra sweetness. ❤️*
